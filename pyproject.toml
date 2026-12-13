@@ -1,0 +1,28 @@
+[project]
+name = "non-ocr-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "manthapavankumar11@gmail.com", email = "manthapavankumar11@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pydantic-settings>=2.16.4",
+    "pymupdf>=2.2",
+    "pillow>=13.0.0",
+    "azure-core>=1.41.0",
+    "azure-storage-blob>=12.31.1",
+    "torch>=2.15.0",
+    "transformers>=5.27.1",
+    "sentence-transformers[image]>=6.3.0",
+    "qdrant-client>=1.20.1",
+    "openai>=3.68.0",
+]
+
+[project.scripts]
+non-ocr-rag = "non_ocr_rag:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
