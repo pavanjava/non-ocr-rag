@@ -240,5 +240,3 @@ How to read these numbers:
 - [Qdrant](https://qdrant.tech/)
 - [vLLM](https://docs.vllm.ai/)
 - [PyMuPDF](https://pymupdf.readthedocs.io/)
-
---- END ---
